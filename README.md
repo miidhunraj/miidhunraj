@@ -108,9 +108,6 @@ drwxr-xr-x  midhun  staff   projects/
 ### 🖐️ Air-Gap
 > AI-powered hand gesture recognition system that replaces the mouse entirely. Built with **OpenCV + MediaPipe**, it tracks hand landmarks in real-time to control cursor movement, clicks, and scrolling — zero hardware required.
 
-### 🕵️ Instagram OSINT Telegram Bot
-> A powerful OSINT tool disguised as a Telegram bot. Input a target Instagram handle and extract profile metadata, reels, followers, stories, and more. Built for ethical research and digital footprint analysis.
-
 ### ⚡ Easy Pluck
 > Automation-first utility tool designed to eliminate repetitive digital workflows. Smart scripting meets user-friendly execution.
 
@@ -155,9 +152,9 @@ drwxr-xr-x  midhun  staff   projects/
 |:--------:|:------:|
 | 💼 LinkedIn | [miidhunraj](https://linkedin.com/in/midhunraj06) |
 | 🐙 GitHub | [miidhunraj](https://github.com/miidhunraj) |
-| 📸 Instagram | [miidhunee](https://instagram.com/miidhunee) |
-| 🌐 Portfolio | [miidhunraj.com](miidhunraj.live) |
-| 📧 Email | [miidhunraj@gmail.com](mailto:miidhunraj@gmail.com) |
+| 📸 Instagram | [miidhuneey](https://instagram.com/miidhunee) |
+| 🌐 Portfolio | [miidhunraj.in](https://miidhunraj.live) |
+| 📧 Email | [miidhunraj](mailto:miidhunraj@gmail.com) |
 
 </div>
 
