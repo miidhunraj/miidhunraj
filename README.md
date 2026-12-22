@@ -4,7 +4,7 @@ BCA student at Srinivas University, Mangaluru, specialising in AWS Cloud, Data A
 
 **Open to a security internship**, ideally on a team where cloud security and ethical hacking meet real infrastructure. Graduating August 2027.
 
-[Portfolio](https://miidhunraj.github.io/port) · [LinkedIn](https://www.linkedin.com/in/midhunraj06) · [Email](mailto:miidhunraj@gmail.com) · [Instagram](https://instagram.com/miidhunee)
+[Portfolio](https://miidhunraj.live) · [LinkedIn](https://www.linkedin.com/in/miidhunraj) · [Email](mailto:miidhunraj@gmail.com) · [Instagram](https://instagram.com/miidhunee)
 
 ---
 
@@ -12,6 +12,7 @@ BCA student at Srinivas University, Mangaluru, specialising in AWS Cloud, Data A
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Onam 2026](https://github.com/miidhunraj/onam-registration) | College festival registration with manual UPI payment verification, digital passes and one-time QR check-in. | Web development, QR codes |
 | [AirGap Connect](https://github.com/miidhunraj/AirGap_V2) | Turns a phone into a remote for a Windows PC over local Wi-Fi. Local-first: a Flask receiver serves a PWA, devices pair by QR code, no accounts or cloud. Released as v2.0.0. | Python, Flask, PWA, pyautogui |
 | [GDork](https://github.com/miidhunraj/GDork) | Reconnaissance automation for authorised security research. 80+ Google dorks in six categories, target locking, user-agent rotation, jittered rate limits, JSON and text export. | Python, rich, BeautifulSoup |
 | [M1D WiFi Toolkit](https://github.com/miidhunraj/m1d-wifitools) | Educational, menu-driven wireless security toolkit for Kali Linux and Termux, for authorised networks only. Monitor mode, MAC spoofing, handshake and PMKID capture, hashcat cracking, WPS testing. | Bash, aircrack-ng, hashcat |
@@ -65,4 +66,4 @@ Currently learning: OWASP Top 10, AWS IAM, buffer overflows.
 
 ## Contact
 
-Email [miidhunraj@gmail.com](mailto:miidhunraj@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/midhunraj06).
+Email [miidhunraj@gmail.com](mailto:miidhunraj@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/miidhunraj).
